@@ -55,6 +55,17 @@ config.keys = {
   { key = "h", mods = "CTRL", action = act.ActivateTabRelative(-1) },
   { key = "l", mods = "CTRL", action = act.ActivateTabRelative(1) },
   { key = "o", mods = "CMD", action = act.TogglePaneZoomState },
+  -- Copy only when WezTerm holds a selection: an app that captures the mouse (Claude Code, tmux)
+  -- copies its own selection, and an empty WezTerm copy would overwrite it.
+  {
+    key = "c",
+    mods = "CMD",
+    action = wezterm.action_callback(function(window, pane)
+      if window:get_selection_text_for_pane(pane) ~= "" then
+        window:perform_action(act.CopyTo("Clipboard"), pane)
+      end
+    end),
+  },
   -- Move tabs
   { key = "LeftArrow", mods = "CMD", action = wezterm.action({ MoveTabRelative = -1 }) },
   { key = "RightArrow", mods = "CMD", action = wezterm.action({ MoveTabRelative = 1 }) },

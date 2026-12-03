@@ -8,6 +8,8 @@ brew "bash"
 brew "bat"
 # Yet another cross-platform graphical process/system monitor
 brew "bottom"
+# CLI tool for analyzing Claude Code usage from local JSONL files
+brew "ccusage"
 # Dependency manager for Cocoa projects
 brew "cocoapods"
 # View disk space usage and delete unwanted data, fast
@@ -92,8 +94,8 @@ cask "betaflight-configurator"
 cask "claude-code@latest"
 # Ghostty-based terminal with vertical tabs and notifications for AI coding agents
 cask "cmux"
-# Write, edit, and chat about your code with AI
-cask "cursor"
+# OpenAI's coding agent that runs in your terminal
+cask "codex"
 # Music player
 cask "deezer"
 # Voice and text chat software
@@ -102,14 +104,20 @@ cask "discord"
 cask "docker-desktop"
 # Launch builds and start simulators from your menu bar
 cask "expo-orbit"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
 # AI-powered notepad for meetings
 cask "granola"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
 # Speech to text application
 cask "handy"
 # Keyboard customiser
 cask "karabiner-elements"
+# Free cross-platform office suite, fresh version
+cask "libreoffice"
 # VPN client
 cask "mullvad-vpn"
 # Free and open-source RSS reader
@@ -155,4 +163,3 @@ vscode "usernamehw.errorlens"
 vscode "yoavbls.pretty-ts-errors"
 cargo "cargo-deny"
 cargo "gelatyx"
-npm "corepack"
